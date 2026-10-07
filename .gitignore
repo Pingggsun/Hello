@@ -1,0 +1,4 @@
+outputs/
+__pycache__/
+telegram_tracker/inbox/*
+!telegram_tracker/inbox/.gitkeep
