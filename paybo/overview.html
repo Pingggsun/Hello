@@ -29,7 +29,7 @@ th{color:#7dd3fc}
 .foot{margin-top:22px;color:#64748b;font-size:14px;text-align:center}
 </style></head><body>
 <h1>PayBO 全貌圖</h1>
-<div class="sub">給 PSP 的白牌支付營運後台：銀行自動化 + 多幣別 + API + 安全 + IT 支援</div>
+<div class="sub">白牌與支付編排平台：Open Banking 直連 · 多 PSP 路由 · 完整白牌，數天內上線</div>
 
 <div class="flow">
  <div class="box"><h2>① 下游商戶 Merchants</h2>
@@ -39,7 +39,7 @@ th{color:#7dd3fc}
   <div style="text-align:center"><span class="tag">代收 Deposit</span><span class="tag">代付 Withdraw</span><span class="tag">結算 Settlement</span><span class="tag">報表</span></div>
   <div class="grid">
    <div class="f"><b>1 銀行自動化</b>機器人登入→抓對帳單→比對異動→自動標記成功</div>
-   <div class="f"><b>2 多幣別・多方式</b>INR / THB / MMK / JPY / BDT / USDT…</div>
+   <div class="f"><b>2 多幣別・多方式</b>11 個國家走廊：INR / MMK / IDR / BDT / PKR / JPY / KRW / THB…</div>
    <div class="f"><b>3 API</b>JSON、加密標頭、Token、清晰錯誤碼</div>
    <div class="f"><b>4 安全</b>強制 Proxy、2FA、權限控管</div>
    <div class="f" style="grid-column:span 2"><b>5 IT 技術支援</b>商戶串接 · 銀行機器人排障 · 交易核對</div>
@@ -72,5 +72,20 @@ th{color:#7dd3fc}
   <tr><td>通道 / 銀行方</td><td>接入 PSP 生態、取得流量</td></tr>
   <tr><td>Web3 / USDT 業務</td><td>金額偵測調整、跨幣別</td></tr></table></div>
 </div>
-<div class="foot">資料來源：Notion Sales Wiki「PayBO / Pay2P / PayNET 內部營運重點筆記」（2026-07-17）　內部使用，對外前請確認費率與幣別現況</div>
+<div class="box" style="margin-top:24px"><h2>三種產品與費率（USD，依月交易量級距）</h2>
+ <table>
+ <tr><th>產品</th><th>走廊</th><th>&lt;1M</th><th>1–2M</th><th>&gt;2M</th><th>說明</th></tr>
+ <tr><td><b>Open Banking</b></td><td>INR<br>MMK<br>IDR<br>Payout</td><td>0.80%<br>0.60%<br>0.40%<br>0.10%</td><td>0.72%<br>0.54%<br>0.36%<br>0.10%</td><td>0.65%<br>0.48%<br>0.32%<br>0.10%</td><td>直連銀行 Open Banking 通道</td></tr>
+ <tr><td><b>Orchestration</b></td><td>INR / MMK / IDR</td><td>0.40%</td><td>0.30%</td><td>0.20%</td><td>多 PSP 路由、集中管理</td></tr>
+ <tr><td><b>Whitelabel</b></td><td colspan="4">全走廊：通道費率 + 0.15% ~ 0.25% PayBO 加價</td><td>完整白牌自建</td></tr>
+ </table>
+ <div class="steps" style="margin-top:14px">
+  <div><b>Setup</b>Open Banking / Orch：2,000 USD<br>Whitelabel：6,000–8,000 USD</div>
+  <div><b>最低服務費</b>5,000 USD / 月</div>
+  <div><b>通道 / 帳戶維護</b>150 / 50 per line</div>
+  <div><b>支援</b>Priority 24/7：2,000 / 月<br>Whitelabel 專屬工程師：4,500–5,000 / 月<br>標準支援：內含</div>
+ </div>
+ <div style="margin-top:14px;font-size:16px;color:#cbd5e1"><b style="color:#7dd3fc">11 個走廊：</b>India · Bangladesh · Pakistan · Japan · S. Korea · Cambodia · Malaysia · Thailand · Vietnam · Myanmar · Indonesia</div>
+</div>
+<div class="foot">資料來源：PayBO Factsheet（2026-09-17，費率與走廊）＋ Notion Sales Wiki「PayBO / Pay2P / PayNET 內部營運重點筆記」（2026-07-17）　對外前請確認最新報價</div>
 </body></html>

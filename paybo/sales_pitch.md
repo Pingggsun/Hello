@@ -1,7 +1,7 @@
 # PayBO Sales Pitch
 
 > 內部草稿。資料來源：Notion Sales Wiki「PayBO / Pay2P / PayNET 內部營運重點筆記」(2026-07-17)。
-> 費率、幣別、通道現況對外前請再確認；本稿不含任何報價。
+> 費率與走廊來自 PayBO Factsheet（2026-09-17）；對外前請確認是否為最新版本。
 
 ---
 
@@ -15,6 +15,24 @@ PayBO 是給 PSP 的白牌支付營運後台：**銀行自動化對帳、多幣�
 > PayBO 用銀行機器人自動登入、抓對帳單、比對入帳並標記成功，不用人工盯單。
 > 後台掛你自己的 Logo 與子帳號權限，商戶用 H2H 或收銀台兩種 API 接入，我們的 IT 團隊負責串接、排障與交易核對。
 > 客戶入駐最長 3 個工作天。
+
+## 2.5 三種產品怎麼選（依 Factsheet 2026-09-17）
+
+| 產品 | 適合誰 | 費率（月量級距 <1M / 1–2M / >2M） |
+|---|---|---|
+| **Open Banking** | 要直連銀行、自動對帳的 PSP | INR 0.80 / 0.72 / 0.65%；MMK 0.60 / 0.54 / 0.48%；IDR 0.40 / 0.36 / 0.32%；Payout 0.10% |
+| **Orchestration** | 已有多家 PSP，要集中路由與管理 | INR / MMK / IDR：0.40 / 0.30 / 0.20% |
+| **Whitelabel** | 要完整自有品牌的平台 | 全走廊：通道費率 + 0.15%–0.25% PayBO 加價 |
+
+**費用（USD）**
+- Setup：Open Banking / Orchestration 2,000；Whitelabel 6,000–8,000
+- 最低服務費：5,000 / 月
+- 通道 / 帳戶維護：150 / 50 per line
+- 支援：Priority 24/7 2,000 / 月；Whitelabel 專屬工程師 4,500–5,000 / 月；標準支援內含；Whitelabel 前 2 條通道免費
+
+**走廊（11）**：India、Bangladesh、Pakistan、Japan、S. Korea、Cambodia、Malaysia、Thailand、Vietnam、Myanmar、Indonesia
+
+**Factsheet 主打詞**：Telegram Chatbots 自動化、數據驅動 KYC 與分析、數天上線（go live in days, not weeks）、全主要銀行、P2P Ready、24/7 即時支援、分級支援。
 
 ## 3. 2 分鐘完整版（照順序講）
 
@@ -59,7 +77,8 @@ PayBO 是給 PSP 的白牌支付營運後台：**銀行自動化對帳、多幣�
 | 「銀行自動化會不會被封？」 | 存取銀行強制走代理，並有 2FA 與權限控管；機器人異常會立刻停機並通知。 |
 | 「新幣別能不能做？」 | 已整合過的幣別（如印度銀行）最快 1–2 天；沒做過的需探索約 2 週，會先告知可行性。 |
 | 「商戶接得慢」 | 商戶進度取決於商戶本身，我們提供 UAT 憑據、文件與 IT 協助回呼測試。 |
-| 「價格？」 | 不在此稿報價；依幣別與通道提供專屬報價，請以最新 Rate Card 為準。 |
+| 「價格？」 | 先講 Factsheet 公開費率（見 2.5）：Open Banking 最低 INR 0.65%、Orchestration 最低 0.20%；量大級距更低，客製報價另談。 |
+| 「最低費用？」 | 最低服務費 5,000 USD / 月，Setup 2,000 USD（Whitelabel 6,000–8,000 USD）。 |
 
 ## 7. Call to Action
 
@@ -76,4 +95,7 @@ PayBO 是給 PSP 的白牌支付營運後台：**銀行自動化對帳、多幣�
 
 - 對外是否可講 PayNET / Pay2P？（目前筆記標示為新產品線，本稿未放入主講稿）
 - 要不要加入實際成功率數據或客戶案例？（筆記只有內部 INR 通道成功率，未放進對外稿）
-- 報價與費率請你補上最新版本。
+- Factsheet 的量級距（<1M / 1–2M / >2M）沒標單位與週期，我暫寫「月交易量」，請確認是否為 USD。
+- 「通道 / 帳戶維護 150 / 50 per line」沒說明兩個數字各代表什麼，已照原文寫，請確認。
+- 筆記提到的 USDT、THB 通道與 Factsheet 走廊不完全一致（Factsheet 無 USDT），全貌圖已改以 Factsheet 為準。
+- 文首「不含任何報價」已不適用，費率來自 Factsheet。
