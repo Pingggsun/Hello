@@ -1,0 +1,90 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><title>PayBO Mobile</title><style>
+*{box-sizing:border-box;margin:0;padding:0}
+:root{--p:#7c2cf0;--i:#4f46ff;--ink:#1a0f3a;--mute:#5b5578;--line:#e9e3fa}
+body{font-family:'Inter','DejaVu Sans',sans-serif;color:var(--ink);background:#fbf9ff;position:relative;overflow:hidden}
+.top{display:flex;justify-content:space-between;align-items:center}
+.top img{display:block}
+.top .tl{font-weight:600;color:var(--mute);letter-spacing:.14em;text-transform:uppercase}
+.hero{position:relative;overflow:hidden;color:#fff;background:radial-gradient(900px 600px at 78% 40%,#6d28d9aa,transparent 70%),linear-gradient(135deg,#150532 0%,#2a0e6b 55%,#4c1d95 100%)}
+.hero:before{content:"";position:absolute;inset:0;background-image:url("data:image/svg+xml,%3Csvg width='28' height='49' viewBox='0 0 28 49' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill-rule='evenodd'%3E%3Cg fill='%23ffffff' fill-opacity='0.07'%3E%3Cpath d='M13.99 9.25l13 7.5v15l-13 7.5L1 31.75v-15l12.99-7.5zM3 17.9v12.7l10.99 6.34 11-6.35V17.9l-11-6.34L3 17.9zM0 15l12.98-7.5V0h-2v6.35L0 12.69v2.3zm0 18.5L12.98 41v8h-2v-6.85L0 35.81v-2.3zM15 0v7.5L27.99 15H28v-2.31h-.01L17 6.35V0h-2zm0 49v-8l12.99-7.5H28v2.31h-.01L17 42.15V49h-2z'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E");opacity:1}
+.hero>*{position:relative}
+.eyebrow{font-weight:700;letter-spacing:.2em;text-transform:uppercase;color:#c9b3ff}
+h1{font-weight:800;letter-spacing:-.025em;line-height:1.04;text-wrap:balance}
+h1 em{font-style:normal;background:linear-gradient(90deg,#fde68a,#f9a8d4);-webkit-background-clip:text;background-clip:text;color:transparent}
+.sub{color:#d9ccff;line-height:1.4}
+.pl{display:flex;align-items:center;gap:10px;font-weight:600;background:#ffffff1a;border:1px solid #ffffff33;border-radius:999px;color:#fff}
+.tags{display:flex;gap:10px;justify-content:center}
+.tags i{font-style:normal;font-weight:700;color:#fff;background:#ffffff1f;border:1px solid #ffffff3d;border-radius:999px}
+.sec{font-weight:800;letter-spacing:.18em;text-transform:uppercase;color:var(--p)}
+.pr{display:flex;gap:16px;align-items:flex-start}
+.num{font-weight:800;line-height:1;background:linear-gradient(135deg,var(--p),var(--i));-webkit-background-clip:text;background-clip:text;color:transparent}
+.pr b{display:block;font-weight:800}
+.pr p{color:var(--mute);line-height:1.4}
+.rt{display:grid;grid-template-columns:auto 1fr;gap:4px 16px;margin-top:10px}
+.rt{align-items:baseline}.rt span{color:var(--mute);font-weight:600}.pr .rt b{color:var(--p);font-weight:800;display:inline;font-size:inherit}
+.cap{font-weight:600;letter-spacing:0;text-transform:none;color:var(--mute);margin-left:14px}
+.fees{display:flex;background:#f1eaff;border-radius:20px}
+.fees div{flex:1;display:flex;flex-direction:column}
+.fees span{color:var(--mute);font-weight:600}.fees b{font-weight:800;color:var(--ink)}
+.tcard,.fcard{background:#fff;border:1px solid var(--line);border-radius:22px;box-shadow:0 14px 40px #7c2cf014,0 2px 6px #1a0f3a0a;overflow:hidden}
+.rtab{width:100%;border-collapse:collapse}
+.rtab th{background:linear-gradient(120deg,var(--p),var(--i));color:#fff;text-align:left;font-weight:700}
+.rtab th:nth-child(n+3),.rtab td.n{text-align:center}
+.rtab td{border-top:1px solid var(--line)}
+.rtab tr.g td{border-top:2px solid #d9cdf7}.rtab tbody tr:first-child td{border-top:none}
+.rtab td.pn{background:#faf7ff;vertical-align:middle}
+.pn b{display:block;font-weight:800}.pn small{display:block;color:var(--mute);font-weight:600}
+.rtab td.c{font-weight:700;color:var(--ink)}
+.rtab td.n{font-weight:700;color:var(--ink)}.rtab td.best{color:var(--p);font-weight:800;background:#f6f0ff}
+.rtab td.flat{background:linear-gradient(90deg,#f6f0ff,#efe6ff,#f6f0ff)}
+.flat b{color:var(--p);font-weight:800;margin-right:12px}.flat span{color:var(--mute);font-weight:600}
+.wl{color:var(--p);font-weight:800}.all{color:var(--mute);font-weight:600}
+.ft2{font-weight:800;letter-spacing:.16em;text-transform:uppercase;color:var(--p)}
+.fr{display:flex;justify-content:space-between;gap:14px;border-top:1px solid var(--line)}
+.fr span{color:var(--mute);font-weight:600}.fr b{font-weight:800;color:var(--ink);text-align:right;white-space:nowrap}
+.fl{text-align:center}
+.fc{border-radius:50%;background-size:cover;background-position:center;border:3px solid #fff;box-shadow:0 8px 18px #1a0f3a33,0 0 0 1px #1a0f3a1a;margin:0 auto}
+.fl b{display:block;font-weight:700;color:var(--fg)}
+.fl i{display:block;font-style:normal;font-weight:800;color:var(--p)}
+.btn{display:inline-flex;align-items:center;gap:12px;font-weight:800;color:#fff;background:linear-gradient(120deg,var(--p),var(--i));border-radius:999px;box-shadow:0 14px 34px #7c2cf055}
+.cs{color:var(--mute);font-weight:600}
+
+body{width:1080px}
+.page{padding:40px 36px 44px;display:flex;flex-direction:column;gap:26px}
+.top img{height:68px}.top .tl{font-size:22px}
+.hero{border-radius:50px;padding:50px 46px 44px;margin-top:0}
+.eyebrow{font-size:20px}
+h1{font-size:88px;margin-top:16px}
+.sub{font-size:30px;margin-top:20px}
+.pills{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:30px}
+.pl{font-size:22px;padding:14px 18px;border-radius:24px;line-height:1.25}
+.sec{font-size:22px;font-weight:800;letter-spacing:.16em;text-transform:uppercase;color:var(--p);margin-bottom:14px}
+.rtab th{padding:16px 16px;font-size:23px}
+.rtab td{padding:13px 16px;font-size:28px}
+.rtab td.n{font-size:32px}
+.rtab td.c{font-size:27px}
+.pn b{font-size:28px}.pn small{font-size:20px}
+.flat b{font-size:inherit}.flat span{font-size:22px}
+.wl{font-size:27px}.all{font-size:21px;display:block;margin-top:2px}
+.tcard{border-radius:26px}
+.fgrid{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.ft{background:#fff;border:1px solid var(--line);border-radius:22px;padding:20px 22px;box-shadow:0 10px 28px #7c2cf012;display:flex;flex-direction:column;gap:6px}
+.ft.wide{grid-column:span 2}
+.ft span{font-size:22px;color:var(--mute);font-weight:600;line-height:1.25}
+.ft b{font-size:34px;font-weight:800;color:var(--p);letter-spacing:-.01em}
+.flags{display:grid;grid-template-columns:repeat(6,1fr);gap:20px 0}
+.fc{width:96px;height:96px}.fl i{font-size:26px;margin-top:10px}
+.cta{display:flex;flex-direction:column;align-items:center;gap:16px;margin-top:10px}
+.btn{font-size:38px;padding:28px 60px}
+.cs{font-size:28px;text-align:center}
+</style></head><body><div class="page">
+<div class="top"><img src="assets/logo.png"><div class="tl">PAYBO.IO</div></div>
+<div class="hero"><div class="eyebrow">White-label &amp; payment orchestration</div>
+<h1>Launch your payment business in <em>days</em>, not weeks</h1>
+<div class="sub">Direct bank rails, multi-PSP routing or your own branded platform.</div>
+<div class="pills"><div class="pl"><svg width="22" height="22" viewBox="0 0 24 24"><g fill="none" stroke="#fcd34d" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12 4.5 4.5L19 7"/></g></svg>Deposits confirmed automatically</div><div class="pl"><svg width="22" height="22" viewBox="0 0 24 24"><g fill="none" stroke="#fcd34d" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12 4.5 4.5L19 7"/></g></svg>Live in up to 3 working days</div><div class="pl"><svg width="22" height="22" viewBox="0 0 24 24"><g fill="none" stroke="#fcd34d" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12 4.5 4.5L19 7"/></g></svg>Your brand, your back office</div><div class="pl"><svg width="22" height="22" viewBox="0 0 24 24"><g fill="none" stroke="#fcd34d" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12 4.5 4.5L19 7"/></g></svg>Secure · 2FA · 24/7 IT support</div></div></div>
+<div><div class="sec">Transaction rates by corridor</div><div class="tcard"><table class="rtab"><thead><tr><th>Product</th><th>Corridor</th><th>Under 1M</th><th>1–2M</th><th>Over 2M</th></tr></thead><tbody><tr class="g"><td class="pn" rowspan="4"><b>Open Banking</b><small>Direct bank rails</small></td><td class="c">INR</td><td class="n">0.80%</td><td class="n">0.72%</td><td class="n best">0.65%</td></tr><tr><td class="c">MMK</td><td class="n">0.60%</td><td class="n">0.54%</td><td class="n best">0.48%</td></tr><tr><td class="c">IDR</td><td class="n">0.40%</td><td class="n">0.36%</td><td class="n best">0.32%</td></tr><tr><td class="c">Payout</td><td class="n flat" colspan="3"><b>0.10%</b><span>flat rate · all volumes</span></td></tr><tr class="g"><td class="pn" rowspan="1"><b>Orchestration</b><small>Multi-PSP routing</small></td><td class="c">INR · MMK · IDR</td><td class="n">0.40%</td><td class="n">0.30%</td><td class="n best">0.20%</td></tr><tr class="g"><td class="pn"><b>White-label</b><small>Your branded platform</small></td><td class="c" colspan="4"><b class="wl">Channel rate + 0.15–0.25% PayBO markup</b> <span class="all">all corridors</span></td></tr></tbody></table></div></div>
+<div><div class="sec">Fees · USD</div><div class="fgrid"><div class="ft"><span>Setup · Open Banking / Orchestration</span><b>$2,000</b></div><div class="ft"><span>Setup · White-label</span><b>$6,000–8,000</b></div><div class="ft"><span>Minimum service fee</span><b>$5,000 / month</b></div><div class="ft"><span>Priority 24/7 support</span><b>$2,000 / month</b></div><div class="ft wide"><span>White-label dedicated engineer</span><b>$4,500–5,000 / month</b></div></div></div>
+<div><div class="sec">Available corridors · West &amp; East Asia</div><div class="flags"><div class="fl"><div class="fc" style="background-image:url(assets/flags/IN.svg)"></div><i>INR</i></div><div class="fl"><div class="fc" style="background-image:url(assets/flags/BD.svg)"></div><i>BDT</i></div><div class="fl"><div class="fc" style="background-image:url(assets/flags/PK.svg)"></div><i>PKR</i></div><div class="fl"><div class="fc" style="background-image:url(assets/flags/JP.svg)"></div><i>JPY</i></div><div class="fl"><div class="fc" style="background-image:url(assets/flags/KR.svg)"></div><i>KRW</i></div><div class="fl"><div class="fc" style="background-image:url(assets/flags/KH.svg)"></div><i>KHR</i></div><div class="fl"><div class="fc" style="background-image:url(assets/flags/MY.svg)"></div><i>MYR</i></div><div class="fl"><div class="fc" style="background-image:url(assets/flags/TH.svg)"></div><i>THB</i></div><div class="fl"><div class="fc" style="background-image:url(assets/flags/VN.svg)"></div><i>VND</i></div><div class="fl"><div class="fc" style="background-image:url(assets/flags/MM.svg)"></div><i>MMK</i></div><div class="fl"><div class="fc" style="background-image:url(assets/flags/ID.svg)"></div><i>IDR</i></div></div></div>
+<div class="cta"><a class="btn">Get a custom quote&nbsp;➜</a><div class="cs">paybo.io/pricing &nbsp;·&nbsp; sales@paybo.io</div></div>
+</div></body></html>
